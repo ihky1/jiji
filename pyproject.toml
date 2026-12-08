@@ -7,7 +7,9 @@ authors = [
     { name = "Hlib Kyba", email = "hlib.kyba@student.tuke.sk" }
 ]
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "pydantic>=2.14.4",
+]
 
 [project.scripts]
 jiji = "jiji:main"

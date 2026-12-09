@@ -14,3 +14,7 @@ wheels/
 
 # Agent
 .opencode
+
+# Personal planning docs
+ROADMAP.md
+CONVENTIONS.md

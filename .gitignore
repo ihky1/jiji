@@ -18,3 +18,8 @@ wheels/
 # Personal planning docs
 ROADMAP.md
 CONVENTIONS.md
+
+# Tool caches
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
